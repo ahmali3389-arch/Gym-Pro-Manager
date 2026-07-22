@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard · Gym Management</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" href="#">
+</head>
+<body>
+    <!-- Sidebar -->
+    <aside class="sidebar" id="sidebar">
+        <div class="sidebar-brand">
+            <span class="logo-icon">💪</span>
+            <h2>Gym<span>Management</span></h2>
+        </div>
+        <nav class="sidebar-nav">
+            <ul>
+                <li><a href="index.html" class="active"><span class="nav-icon">📊</span> Dashboard</a></li>
+                <li><a href="members.html"><span class="nav-icon">👥</span> Members</a></li>
+                <li><a href="trainers.html"><span class="nav-icon">🏋️</span> Trainers</a></li>
+                <li><a href="subscriptions.html"><span class="nav-icon">📋</span> Subscriptions</a></li>
+                <li><a href="#"><span class="nav-icon">📈</span> Reports</a></li>
+                <li><a href="#"><span class="nav-icon">⚙️</span> Settings</a></li>
+                <li><a href="login.html" class="logout-link"><span class="nav-icon">🚪</span> Logout</a></li>
+            </ul>
+        </nav>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <!-- Header -->
+        <header class="top-header">
+            <button class="menu-toggle" id="menuToggle">☰</button>
+            <div class="header-search">
+                <input type="text" placeholder="Search...">
+            </div>
+            <div class="header-actions">
+                <span class="notification-badge">🔔</span>
+                <img src="images/avatar.png" alt="avatar" class="user-avatar">
+            </div>
+        </header>
+
+        <!-- Dashboard Content -->
+        <section class="page-content">
+            <h1 class="page-title">Dashboard</h1>
+            
+            <!-- Stats Cards -->
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-icon">👥</div>
+                    <div class="stat-info">
+                        <h3>Members</h3>
+                        <p class="stat-number" data-count="248">0</p>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon">🏋️</div>
+                    <div class="stat-info">
+                        <h3>Trainers</h3>
+                        <p class="stat-number" data-count="12">0</p>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon">✅</div>
+                    <div class="stat-info">
+                        <h3>Active Subs</h3>
+                        <p class="stat-number" data-count="186">0</p>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon">💰</div>
+                    <div class="stat-info">
+                        <h3>Monthly Revenue</h3>
+                        <p class="stat-number" data-count="12450">$0</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Chart & Activity -->
+            <div class="dashboard-grid">
+                <div class="chart-card">
+                    <h3>Membership Growth</h3>
+                    <canvas id="dummyChart" width="400" height="200"></canvas>
+                </div>
+                <div class="activity-card">
+                    <h3>Recent Activities</h3>
+                    <ul class="activity-list">
+                        <li><span>✅</span> John Doe joined <strong>Monthly</strong></li>
+                        <li><span>🏋️</span> Sarah added new trainer <strong>Mike</strong></li>
+                        <li><span>💰</span> Payment received from <strong>Alex</strong></li>
+                        <li><span>📋</span> Subscription renewed for <strong>Emma</strong></li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="main-footer">
+            <p>Copyright © 2026 Gym Management System</p>
+        </footer>
+    </main>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

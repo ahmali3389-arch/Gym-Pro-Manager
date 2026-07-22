@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Subscriptions · Gym Management</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" href="#">
+</head>
+<body>
+    <!-- Sidebar -->
+    <aside class="sidebar" id="sidebar">
+        <div class="sidebar-brand">
+            <span class="logo-icon">💪</span>
+            <h2>Gym<span>Management</span></h2>
+        </div>
+        <nav class="sidebar-nav">
+            <ul>
+                <li><a href="index.html"><span class="nav-icon">📊</span> Dashboard</a></li>
+                <li><a href="members.html"><span class="nav-icon">👥</span> Members</a></li>
+                <li><a href="trainers.html"><span class="nav-icon">🏋️</span> Trainers</a></li>
+                <li><a href="subscriptions.html" class="active"><span class="nav-icon">📋</span> Subscriptions</a></li>
+                <li><a href="#"><span class="nav-icon">📈</span> Reports</a></li>
+                <li><a href="#"><span class="nav-icon">⚙️</span> Settings</a></li>
+                <li><a href="login.html" class="logout-link"><span class="nav-icon">🚪</span> Logout</a></li>
+            </ul>
+        </nav>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <!-- Header -->
+        <header class="top-header">
+            <button class="menu-toggle" id="menuToggle">☰</button>
+            <div class="header-search">
+                <input type="text" placeholder="Search subscriptions..." id="subSearch">
+            </div>
+            <div class="header-actions">
+                <span class="notification-badge">🔔</span>
+                <img src="images/avatar.png" alt="avatar" class="user-avatar">
+            </div>
+        </header>
+
+        <!-- Subscriptions Content -->
+        <section class="page-content">
+            <div class="page-header">
+                <h1 class="page-title">Subscriptions</h1>
+                <div class="page-actions">
+                    <select id="filterSub" class="filter-select">
+                        <option value="all">All</option>
+                        <option value="monthly">Monthly</option>
+                        <option value="quarterly">Quarterly</option>
+                        <option value="yearly">Yearly</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="table-wrapper">
+                <table class="data-table">
+                    <thead>
+                        <tr>
+                            <th>Member</th>
+                            <th>Type</th>
+                            <th>Price</th>
+                            <th>Days</th>
+                            <th>Status</th>
+                            <th>Actions</th>
+                        </tr>
+                    </thead>
+                    <tbody id="subTableBody">
+                        <!-- Dummy data injected by JS -->
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <footer class="main-footer">
+            <p>Copyright © 2026 Gym Management System</p>
+        </footer>
+    </main>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
